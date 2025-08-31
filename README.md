@@ -28,3 +28,6 @@
 ### Развёртывание
 - [x] Проект запускается локально командой:
     npm i && npm run start
+
+### GitHub Pages
+https://mathew-gi.github.io/MyTODO/
